@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/es6-promise/)** | **[npm](https://www.npmjs.com/package/@stackline/es6-promise)** | **[Issues](https://github.com/alexandroit/stackline-es6-promise/issues)** | **[Repository](https://github.com/alexandroit/stackline-es6-promise)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008), `terser` 5.51.4 (CVE-2026-140012).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 5).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/es6-promise@1.0.3` |
+| Package | `@stackline/es6-promise@1.0.4` |
 | API target | `es6-promise@4.2.8` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
